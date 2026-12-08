@@ -1,0 +1,5 @@
+selectivity,mean_ANN_minus_Exact_ms,CI_95_lower,CI_95_upper,conclusion
+0.3,0.1067,0.0831,0.1316,Exact significantly faster
+0.35,-0.2142,-0.2381,-0.1891,ANN-100 significantly faster
+0.4,-0.6818,-0.7078,-0.6546,ANN-100 significantly faster
+0.45,-0.8031,-0.8282,-0.7771,ANN-100 significantly faster

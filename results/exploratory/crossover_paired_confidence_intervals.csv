@@ -1,0 +1,11 @@
+selectivity,comparison,ann_minus_exact_ms,ci95_lower_ms,ci95_upper_ms,ann_significantly_faster,exact_significantly_faster
+0.01,ANN_nprobe_100 vs Exact,1.4537,1.4328,1.4753,False,True
+0.01,ANN_nprobe_50 vs Exact,0.8774,0.8667,0.8886,False,True
+0.05,ANN_nprobe_100 vs Exact,1.1572,1.1368,1.1783,False,True
+0.05,ANN_nprobe_50 vs Exact,0.453,0.4417,0.4645,False,True
+0.1,ANN_nprobe_100 vs Exact,0.6689,0.6483,0.6907,False,True
+0.1,ANN_nprobe_50 vs Exact,-0.1061,-0.1185,-0.0939,True,False
+0.25,ANN_nprobe_100 vs Exact,-0.5531,-0.5755,-0.5295,True,False
+0.25,ANN_nprobe_50 vs Exact,-1.2636,-1.2782,-1.2487,True,False
+0.5,ANN_nprobe_100 vs Exact,-3.6547,-3.6853,-3.6242,True,False
+0.5,ANN_nprobe_50 vs Exact,-4.387,-4.4134,-4.361,True,False

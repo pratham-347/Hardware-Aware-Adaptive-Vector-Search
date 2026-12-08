@@ -1,0 +1,10 @@
+selectivity,selected_baseline,adaptive_minus_baseline_ms,CI_95_lower,CI_95_upper,overhead_pct,conclusion
+0.01,Always_Exact,0.0103,0.0054,0.0152,8.0131,Adaptive overhead statistically detectable
+0.05,Always_Exact,0.0089,0.0061,0.0119,2.289,Adaptive overhead statistically detectable
+0.1,Always_Exact,0.046,0.0399,0.0524,6.7946,Adaptive overhead statistically detectable
+0.25,Always_Exact,0.0186,0.005,0.0316,1.3116,Adaptive overhead statistically detectable
+0.3,Always_ANN_nprobe_100,-0.0469,-0.0599,-0.0338,-2.735,Adaptive faster than selected baseline
+0.35,Always_ANN_nprobe_100,0.0014,-0.0131,0.0158,0.0826,No statistically clear overhead
+0.4,Always_ANN_nprobe_100,-0.0257,-0.0369,-0.0147,-1.4911,Adaptive faster than selected baseline
+0.45,Always_ANN_nprobe_100,-0.0131,-0.0239,-0.0025,-0.7744,Adaptive faster than selected baseline
+0.5,Always_ANN_nprobe_100,-0.0037,-0.0175,0.0101,-0.2116,No statistically clear overhead

@@ -1,0 +1,37 @@
+selectivity,strategy,mean_latency_ms,recall_at_10,incomplete_pct
+0.01,Always Exact,0.1211,1.0,0.0
+0.01,Always ANN-100,1.6334,0.579,96.0
+0.01,Adaptive,0.1211,1.0,0.0
+0.01,Empirical Oracle,0.1211,1.0,0.0
+0.05,Always Exact,0.3687,1.0,0.0
+0.05,Always ANN-100,1.7049,1.0,0.0
+0.05,Adaptive,0.3687,1.0,0.0
+0.05,Empirical Oracle,0.3687,1.0,0.0
+0.1,Always Exact,0.7285,1.0,0.0
+0.1,Always ANN-100,1.7143,1.0,0.0
+0.1,Adaptive,0.7285,1.0,0.0
+0.1,Empirical Oracle,0.7285,1.0,0.0
+0.25,Always Exact,1.4092,1.0,0.0
+0.25,Always ANN-100,1.6284,1.0,0.0
+0.25,Adaptive,1.4092,1.0,0.0
+0.25,Empirical Oracle,1.4092,1.0,0.0
+0.3,Always Exact,1.6452,1.0,0.0
+0.3,Always ANN-100,1.752,1.0,0.0
+0.3,Adaptive,1.6452,1.0,0.0
+0.3,Empirical Oracle,1.6452,1.0,0.0
+0.35,Always Exact,1.9286,1.0,0.0
+0.35,Always ANN-100,1.7144,1.0,0.0
+0.35,Adaptive,1.7144,1.0,0.0
+0.35,Empirical Oracle,1.7144,1.0,0.0
+0.4,Always Exact,2.3926,1.0,0.0
+0.4,Always ANN-100,1.7108,1.0,0.0
+0.4,Adaptive,1.7108,1.0,0.0
+0.4,Empirical Oracle,1.7108,1.0,0.0
+0.45,Always Exact,2.5286,1.0,0.0
+0.45,Always ANN-100,1.7255,1.0,0.0
+0.45,Adaptive,1.7255,1.0,0.0
+0.45,Empirical Oracle,1.7255,1.0,0.0
+0.5,Always Exact,2.889,1.0,0.0
+0.5,Always ANN-100,1.6395,1.0,0.0
+0.5,Adaptive,1.6395,1.0,0.0
+0.5,Empirical Oracle,1.6395,1.0,0.0

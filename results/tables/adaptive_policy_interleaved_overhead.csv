@@ -1,0 +1,10 @@
+selectivity,selected_baseline,adaptive_minus_baseline_ms,CI_95_lower,CI_95_upper,overhead_pct
+0.01,Always_Exact,0.0047,0.0019,0.008,3.1457
+0.05,Always_Exact,0.002,-0.0037,0.0076,0.4052
+0.1,Always_Exact,0.0069,0.0019,0.0123,0.7832
+0.25,Always_Exact,-0.0019,-0.0134,0.0097,-0.1174
+0.3,Always_ANN_nprobe_100,0.008,-0.0009,0.017,0.4115
+0.35,Always_ANN_nprobe_100,0.0064,-0.0048,0.0175,0.3205
+0.4,Always_ANN_nprobe_100,0.0172,0.0076,0.0273,0.8662
+0.45,Always_ANN_nprobe_100,0.0006,-0.0102,0.0113,0.0288
+0.5,Always_ANN_nprobe_100,-0.0087,-0.0186,0.0009,-0.446

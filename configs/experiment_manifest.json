@@ -1,0 +1,102 @@
+{
+    "project": "Hardware-Aware Adaptive Filtered Vector Search",
+    "experiment": "Final adaptive policy interleaved benchmark",
+    "timestamp_utc": "2026-12-08T16:17:52.353571+00:00",
+    "hardware": {
+        "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+        "processor": "x86_64",
+        "architecture": "x86_64",
+        "logical_cpu_count": 2
+    },
+    "software": {
+        "python": "3.13.16",
+        "numpy": "2.4.6",
+        "pandas": "2.2.3",
+        "faiss": "1.16.1"
+    },
+    "dataset": {
+        "seed": 42,
+        "database_vectors_shape": [
+            50000,
+            128
+        ],
+        "query_vectors_shape": [
+            200,
+            128
+        ],
+        "database_size": 50000,
+        "dimension": 128,
+        "query_count": 200,
+        "category_count": 20,
+        "query_generation": "Select database vectors, add Gaussian noise with standard deviation 0.10, then L2-normalize.",
+        "vectors_l2_normalized": true
+    },
+    "filter_workloads": {
+        "type": "uniform_random_fixed_size_masks",
+        "category_conditioned": false,
+        "nested_masks": false,
+        "original_selectivities": [
+            0.01,
+            0.05,
+            0.1,
+            0.25,
+            0.5
+        ],
+        "original_seed": 42,
+        "original_source_vector_included": true,
+        "intermediate_selectivities": [
+            0.3,
+            0.35,
+            0.4,
+            0.45
+        ],
+        "intermediate_seed": 314159,
+        "intermediate_source_vector_included": false
+    },
+    "index": {
+        "type": "FAISS IVF-Flat",
+        "nlist": 100,
+        "nprobe": 100,
+        "candidate_k": 500,
+        "metric_type": 0
+    },
+    "adaptive_policy": {
+        "threshold": 0.275,
+        "exact_condition": "selectivity <= threshold",
+        "ann_condition": "selectivity > threshold",
+        "ann_configuration": "nprobe=100, candidate_k=500",
+        "fallback": "Exact if ANN returns fewer than k results",
+        "k": 10,
+        "threshold_status": "provisional; selected on evaluated workload"
+    },
+    "benchmark": {
+        "repetitions": 10,
+        "warmup_queries_per_selectivity_and_configuration": 20,
+        "queries_per_selectivity": 200,
+        "number_of_selectivities": 9,
+        "number_of_configurations": 3,
+        "timed_search_observations": 54000,
+        "configurations": [
+            "Always_Exact",
+            "Always_ANN_nprobe_100",
+            "Adaptive"
+        ],
+        "selectivities": [
+            0.01,
+            0.05,
+            0.1,
+            0.25,
+            0.3,
+            0.35,
+            0.4,
+            0.45,
+            0.5
+        ],
+        "faiss_threads": 1,
+        "blas_threads": 1,
+        "timing_method": "interleaved paired query benchmark",
+        "bootstrap_unit": "query",
+        "bootstrap_repetitions": 10000,
+        "bootstrap_seed": 20261211
+    }
+}

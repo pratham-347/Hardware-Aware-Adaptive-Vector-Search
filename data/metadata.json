@@ -1,0 +1,8 @@
+{
+    "seed": 42,
+    "num_vectors": 50000,
+    "dimensions": 128,
+    "num_categories": 20,
+    "num_queries": 200,
+    "description": "Controlled synthetic filtered vector search benchmark"
+}
